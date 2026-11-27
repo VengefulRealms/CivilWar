@@ -2,7 +2,7 @@ const holds = {
   "Haafingar": {
   owner: "Mede Empire",
   capital: "Solitude",
-  jarl: "Jarl Freyja Storm-Bringer",
+  jarl: "Interim Governor Percival Godwinson",
   strength: "★★★★★",
   description: "Home to Solitude and the Imperial administration in Skyrim. Its coastline and fortified capital make it one of the most strategically secure holds."
 },
@@ -76,7 +76,7 @@ const castles = {
     },
 
     "Fort Dunstad": {
-        owner: "Bandits",
+        owner: "Stormcloaks",
         commander: "N/A",
         garrison: 32,
         supplies: "Unknown",

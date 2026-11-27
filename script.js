@@ -10,8 +10,8 @@ const holds = {
   "Hjaalmarch": {
     owner: "Neutral",
     capital: "Morthal",
-    jarl: "Jarl Mjoll Wolfs-Bane",
-    strength: "★★★☆☆",
+    jarl: "N/A",
+    strength: "☆☆☆☆☆",
     description: "A difficult marshland centred on Morthal. Its terrain limits large army movement but provides strong defensive opportunities."
   },
 
@@ -42,15 +42,15 @@ const holds = {
   "The Pale": {
     owner: "Neutral",
     capital: "Dawnstar",
-    jarl: "Jarl Ulysses Dragon-Heart",
-    strength: "★★☆☆☆",
+    jarl: "N/A",
+    strength: "☆☆☆☆☆",
     description: "Dawnstar provides a northern port and access to the Sea of Ghosts. Harsh weather makes extended campaigns difficult."
   },
 
   "Eastmarch": {
     owner: "Stormcloaks",
     capital: "Windhelm",
-    jarl: "Steward Stenvar the Ironhand",
+    jarl: "Regent Siegmar Rook",
     strength: "★★★☆☆",
     description: "Windhelm is the political and military centre of the rebellion. Eastmarch is heavily defended and capable of supporting major armies."
   },

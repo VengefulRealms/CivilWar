@@ -103,12 +103,12 @@ const castles = {
     },
 
       "Broken Tower Redoubt": {
-        owner: "Falmer Marauders",
-        commander: "Unknown",
-        garrison: 50,
+        owner: "Imperial Legion",
+        commander: "Prefect Storm-bow",
+        garrison: 10,
         supplies: "Unknown",
-        status: "Unknown",
-        description: "Unknown."
+        status: "Consolidating...",
+        description: "FOB for the Liberation of The Reach"
     },
 
       "Fort Sungard": {
@@ -185,10 +185,10 @@ const castles = {
 
     "Fort Snowhawk": {
         owner: "Imperial Legion",
-        commander: "Centurion Darvin",
-        garrison: 10,
+        commander: "Tribune Darvin",
+        garrison: 20,
         supplies: "Unknown",
-        status: "Consolidating",
+        status: "Garrisoned",
         description: "Unknown"
   }
 };

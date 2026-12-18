@@ -8,7 +8,7 @@ const holds = {
 },
 
   "Hjaalmarch": {
-    owner: "Neutral",
+    owner: "Mede Empire",
     capital: "Morthal",
     jarl: "N/A",
     strength: "☆☆☆☆☆",
@@ -40,7 +40,7 @@ const holds = {
   },
 
   "The Pale": {
-    owner: "Neutral",
+    owner: "Stormcloaks",
     capital: "Dawnstar",
     jarl: "N/A",
     strength: "☆☆☆☆☆",

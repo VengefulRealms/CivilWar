@@ -18,15 +18,15 @@ const holds = {
   "The Reach": {
     owner: "Mede Empire",
     capital: "Markarth",
-    jarl: "Jarl Jothar Iron-Helm II",
-    strength: "★★★★☆",
+    jarl: "Regent Oracus Iron-Helm",
+    strength: "★★☆☆☆",
     description: "Markarth controls rich silver mines and mountain passes. The terrain strongly favours defenders and irregular warfare."
   },
 
   "Whiterun": {
-    owner: "Neutral",
+    owner: "Stormcloaks",
     capital: "Whiterun",
-    jarl: "Jarl Alaric Lupercal",
+    jarl: "Jarl Alaric the Oathbreaker",
     strength: "★★★★★",
     description: "Whiterun controls the centre of Skyrim and remains a decisive strategic prize. Roads from nearly every major region pass through the hold."
   },
@@ -51,14 +51,14 @@ const holds = {
     owner: "Stormcloaks",
     capital: "Windhelm",
     jarl: "Regent Siegmar Rook",
-    strength: "★★★☆☆",
+    strength: "★★★★☆",
     description: "Windhelm is the political and military centre of the rebellion. Eastmarch is heavily defended and capable of supporting major armies."
   },
 
   "The Rift": {
     owner: "Neutral",
     capital: "Riften",
-    jarl: "Jarl Signy Windtorn",
+    jarl: "Jarl Mordeistir Ordthiane",
     strength: "★★★☆☆",
     description: "The Rift controls routes into Morrowind and southern Skyrim. Its forests and waterways complicate military operations."
   }
@@ -67,8 +67,8 @@ const holds = {
 const castles = {
 
     "Fort Greymoor": {
-        owner: "Whiterun Guards",
-        commander: "Unknown",
+        owner: "Stormcloaks",
+        commander: "Rylanor the Fell-Handed",
         garrison: 40,
         supplies: "Unknown",
         status: "Unknown",
@@ -104,7 +104,7 @@ const castles = {
 
       "Broken Tower Redoubt": {
         owner: "Imperial Legion",
-        commander: "Prefect Storm-bow",
+        commander: "Unknown",
         garrison: 10,
         supplies: "Unknown",
         status: "Consolidating...",

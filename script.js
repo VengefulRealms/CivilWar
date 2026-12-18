@@ -226,7 +226,7 @@ function showCastle(name) {
         .closest(".info-card")
         .querySelector("h3").textContent = "Commander";
 
-    document.querySelector("#capital")
+    document.querySelector("#status")
         .closest(".info-card")
         .querySelector("h3").textContent = "Status";
 

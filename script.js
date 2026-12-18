@@ -239,7 +239,8 @@ function showCastle(name) {
         .querySelector("h3").textContent = "Fort Information";
 
     // Update the owner badge
-    updateOwnerBadge(castle.owner);
+    ownerBadge.textContent = castle.owner;
+    ownerBadge.className = `owner-badge ${ownerClass(castle.owner)}`;
   const castleButton = castleButtons.find(
     b => b.dataset.castle === name
 );
@@ -274,9 +275,8 @@ const ownerBadge = document.getElementById("ownerBadge");
 const markers = [...document.querySelectorAll(".hold-marker")];
 const filterButtons = [...document.querySelectorAll(".filter-button")];
 
-function updateOwnerBadge(ownerName) {
-    ownerBadge.textContent = ownerName;
-    ownerBadge.className = `owner-badge ${ownerClass(ownerName)}`;
+function ownerClass(ownerName) {
+  return ownerName.toLowerCase().replace(/\s+/g, "-");
 }
 
 function selectHold(name) {
@@ -317,7 +317,8 @@ jarl.textContent = hold.jarl;
 strength.textContent = hold.strength;
 description.textContent = hold.description;
 
-  updateOwnerBadge(hold.owner);
+  ownerBadge.textContent = hold.owner;
+  ownerBadge.className = `owner-badge ${ownerClass(hold.owner)}`;
   const marker = markers.find(m => m.dataset.hold === name);
 if (marker) {
     marker.dataset.owner = hold.owner;

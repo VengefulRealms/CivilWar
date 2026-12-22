@@ -112,12 +112,12 @@ const castles = {
     },
 
       "Fort Sungard": {
-        owner: "Forsworn",
-        commander: "Unknown",
-        garrison: 50,
+        owner: "Imperial Legion",
+        commander: "Centurion Nero",
+        garrison: 20,
         supplies: "Unknown",
         status: "Unknown",
-        description: "A commanding presence over trade routes."
+        description: "Shared by both the Legion and Markarth."
     },
 
       "Cracked Tusk Keep": {
@@ -185,7 +185,7 @@ const castles = {
 
     "Fort Snowhawk": {
         owner: "Imperial Legion",
-        commander: "Tribune Darvin",
+        commander: "Legate Darvin",
         garrison: 20,
         supplies: "Unknown",
         status: "Garrisoned",

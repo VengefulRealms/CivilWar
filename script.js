@@ -26,7 +26,7 @@ const holds = {
   "Whiterun": {
     owner: "Stormcloaks",
     capital: "Whiterun",
-    jarl: "Jarl Alaric the Oathbreaker",
+    jarl: "Council of Whiterun",
     strength: "★★★★★",
     description: "Whiterun controls the centre of Skyrim and remains a decisive strategic prize. Roads from nearly every major region pass through the hold."
   },

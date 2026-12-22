@@ -380,7 +380,7 @@ h2 {
 =========================== */
 
 /* Imperial Legion - Red */
-.hold-marker[data-owner="Imperial Legion"],
+.hold-marker[data-owner="Mede Empire"],
 .castle-hotspot[data-owner="Imperial Legion"] {
   --marker-colour: #a83a3a;
 }
